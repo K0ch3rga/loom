@@ -27,7 +27,7 @@ export default defineConfig({
 				strict: true
 			}),
 			paths: {
-				base: dev ? '' : `/k0ch3rga/${repoName}`
+				base: dev ? '' : `/${repoName}`
 			},
 			prerender: {
 				handleUnseenRoutes: 'ignore'
